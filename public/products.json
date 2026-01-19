@@ -1,0 +1,76 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Wireless Headphones",
+            "price": 79.99,
+            "image": "🎧",
+            "category": "Electronics",
+            "description": "Premium wireless headphones with noise cancellation"
+        },
+        {
+            "id": 2,
+            "name": "Running Shoes",
+            "price": 129.99,
+            "image": "👟",
+            "category": "Sports",
+            "description": "Lightweight running shoes for maximum comfort"
+        },
+        {
+            "id": 3,
+            "name": "Coffee Maker",
+            "price": 49.99,
+            "image": "☕",
+            "category": "Home",
+            "description": "Automatic coffee maker with timer function"
+        },
+        {
+            "id": 4,
+            "name": "Backpack",
+            "price": 59.99,
+            "image": "🎒",
+            "category": "Fashion",
+            "description": "Durable backpack with laptop compartment"
+        },
+        {
+            "id": 5,
+            "name": "Smart Watch",
+            "price": 199.99,
+            "image": "⌚",
+            "category": "Electronics",
+            "description": "Feature-rich smartwatch with health tracking"
+        },
+        {
+            "id": 6,
+            "name": "Sunglasses",
+            "price": 89.99,
+            "image": "🕶️",
+            "category": "Fashion",
+            "description": "UV protection sunglasses with polarized lenses"
+        },
+        {
+            "id": 7,
+            "name": "Gaming Mouse",
+            "price": 45.99,
+            "image": "🖱️",
+            "category": "Electronics",
+            "description": "High precision gaming mouse with RGB lighting"
+        },
+        {
+            "id": 8,
+            "name": "Yoga Mat",
+            "price": 29.99,
+            "image": "🧘",
+            "category": "Sports",
+            "description": "Non-slip yoga mat for all floor exercises"
+        },
+        {
+            "id": 9,
+            "name": "Plant Pot",
+            "price": 19.99,
+            "image": "🪴",
+            "category": "Home",
+            "description": "Decorative ceramic plant pot for indoor plants"
+        }
+    ]
+}
